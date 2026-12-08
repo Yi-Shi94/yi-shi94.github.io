@@ -75,8 +75,7 @@ a:hover { text-decoration: underline; }
   display: grid; grid-template-columns: 220px 1fr; gap: 22px;
   padding: 16px; margin: 0 -16px 6px; border-radius: 12px;
 }
-.paper.is-new { background: var(--card); box-shadow: 0 1px 0 var(--line), 0 0 0 1px var(--line); }
-.paper-media img, .paper-tile {
+.paper-media img, .paper-media video, .paper-tile {
   width: 100%; aspect-ratio: 3 / 2; border-radius: 8px; display: block;
   object-fit: cover; background: #eee;
 }

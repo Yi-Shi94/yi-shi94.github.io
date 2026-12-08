@@ -22,13 +22,13 @@ title: Home
 
 <section class="section bio">
   <p>
-    My research interests lie in deep learning, generative models, and computer graphics. I aim to enhance the understanding of human motion and integrate AI into the 3D animation production pipeline.
+    My research interests lie in character animation and robotics. I aim to enhance the understanding of human motion and integrate AI into the 3D animation production pipeline.
     My recent work has focused on both kinematic and physics-based motion generation. In the past, I have also conducted research in natural language processing (NLP) and 3D vision.
   </p>
   <p>
     I'm a PhD student at Simon Fraser University, advised by Professor <a href="https://xbpeng.github.io/" target="_blank" rel="noopener">Xue Bin Peng</a>.
     In 2027, I will be joining the University of British Columbia (UBC) together with the group.
-    I have also interned at NVIDIA in the <a href="https://research.nvidia.com/labs/dair/" target="_blank" rel="noopener">DAIR</a> team led by <a href="https://www.umariqbal.info/" target="_blank" rel="noopener">Umar Iqbal</a>, working with <a href="https://tesslerc.github.io/" target="_blank" rel="noopener">Chen Tessler</a> and <a href="https://cs.stanford.edu/~yifengj/" target="_blank" rel="noopener">Yifeng Jiang</a>.
+    I have also interned at NVIDIA in the <a href="https://research.nvidia.com/labs/dair/" target="_blank" rel="noopener">DAIR</a> team, working with <a href="https://tesslerc.github.io/" target="_blank" rel="noopener">Chen Tessler</a> and <a href="https://cs.stanford.edu/~yifengj/" target="_blank" rel="noopener">Yifeng Jiang</a>.
     Before joining SFU, I worked at Shanghai AI Lab with <a href="https://wangjingbo1219.github.io/" target="_blank" rel="noopener">Jingbo Wang</a>, and at XMOV with Congyi Wang.
     I received my M.Sc. from NYU in 2020 under the supervision of Professor <a href="https://nyuad.nyu.edu/en/academics/divisions/engineering/faculty/yi-fang.html" target="_blank" rel="noopener">Yi Fang</a>,
     and Bachelor's degrees from Tongji University and Politecnico di Torino in 2017.
@@ -56,7 +56,9 @@ title: Home
     {% for paper in group.items %}
     <article class="paper{% if paper.new %} is-new{% endif %}{% if paper.teaser_wide %} is-wide{% endif %}">
       <div class="paper-media">
-        {% if paper.teaser %}
+        {% if paper.teaser_video %}
+          <video src="{{ paper.teaser_video | relative_url }}" poster="{{ paper.teaser | relative_url }}" autoplay muted loop playsinline aria-label="{{ paper.short }} teaser"></video>
+        {% elsif paper.teaser %}
           <img src="{{ paper.teaser | relative_url }}" alt="{{ paper.short }} teaser" loading="lazy">
         {% else %}
           <div class="paper-tile"><span>{{ paper.short }}</span></div>

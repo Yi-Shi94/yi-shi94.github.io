@@ -2,7 +2,8 @@ papers:
 
 - title: "GPC: Large-Scale Generative Pretraining for Transferable Motor Control"
   short: "GPC"
-  teaser: "/assets/teasers/2026_gpc.jpg"
+  teaser: "/assets/teasers/2026_gpc_banner.jpg"
+  teaser_video: "/assets/teasers/2026_gpc_banner.mp4"
   teaser_wide: y
   authors: "Yi Shi, Yifeng Jiang, Chen Tessler, Xue Bin Peng"
   venue: "ACM Transactions on Graphics (Proceedings of SIGGRAPH 2026)"

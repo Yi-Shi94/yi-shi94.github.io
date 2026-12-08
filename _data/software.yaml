@@ -1,7 +1,10 @@
 items:
 
 - name: "ProtoMotions"
-  description: "NVIDIA's GPU-accelerated simulation and learning framework for training physically simulated digital humans and humanoid robots. The <a href=\"https://nvlabs.github.io/ProtoMotions/user_guide/gpc.html\" target=\"_blank\" rel=\"noopener\">GPC</a> recipe (a pretrained motion prior adapted to new tasks with small PEFT adapters) ships in ProtoMotions."
+  title: "ProtoMotions3: An Open-source Framework for Humanoid Simulation and Control"
+  authors: "Chen Tessler*, Yifeng Jiang*, Xue Bin Peng, Erwin Coumans, Yi Shi, Haotian Zhang, Davis Rempe, Gal Chechik†, Sanja Fidler†"
+  note: "* equal contribution, † equal advising"
+  description: "NVIDIA's GPU-accelerated simulation and learning framework for training physically simulated digital humans and humanoid robots."
   image: "/assets/teasers/protomotions_racer.jpg"
   video: "/assets/teasers/protomotions_racer.mp4"
   image_caption: "G1 Racer: six Unitree G1 robots racing, driven by one batched policy in ProtoMotions"

@@ -45,6 +45,32 @@ title: Home
   </ul>
 </section>
 
+<!-- ========== OPEN SOURCE ========== -->
+<section class="section" id="software">
+  <h2>Open Source</h2>
+  {% for sw in site.data.software.items %}
+  <article class="paper{% if sw.new %} is-new{% endif %}">
+    <div class="paper-media">
+      {% if sw.video %}<video src="{{ sw.video | relative_url }}" poster="{{ sw.image | relative_url }}" autoplay muted loop playsinline aria-label="{{ sw.image_caption }}"></video>{% else %}<img src="{{ sw.image | relative_url }}" alt="{{ sw.image_caption }}" loading="lazy">{% endif %}
+    </div>
+    <div class="paper-body">
+      <h4>
+        <a href="{{ sw.code }}" target="_blank" rel="noopener">{{ sw.name }}</a>
+        {% if sw.new %}<span class="badge">New</span>{% endif %}
+      </h4>
+      {% if sw.title %}<p class="sw-title">{{ sw.title }}</p>{% endif %}
+      {% if sw.authors %}<p class="authors">{{ sw.authors | replace: "Yi Shi", "<strong>Yi Shi</strong>" }}</p>{% endif %}
+      {% if sw.note %}<p class="sw-note">{{ sw.note }}</p>{% endif %}
+      <p class="sw-desc">{{ sw.description }}</p>
+      <div class="links">
+        {% if sw.code %}<a href="{{ sw.code }}" target="_blank" rel="noopener"><i class="fa fa-github" aria-hidden="true"></i> GitHub</a>{% endif %}
+        {% if sw.docs %}<a href="{{ sw.docs }}" target="_blank" rel="noopener">Docs</a>{% endif %}
+      </div>
+    </div>
+  </article>
+  {% endfor %}
+</section>
+
 <!-- ========== PUBLICATIONS ========== -->
 <section class="section" id="publications">
   <h2>Publications</h2>
@@ -82,29 +108,6 @@ title: Home
       </div>
     </article>
     {% endfor %}
-  {% endfor %}
-</section>
-
-<!-- ========== OPEN SOURCE ========== -->
-<section class="section" id="software">
-  <h2>Open Source</h2>
-  {% for sw in site.data.software.items %}
-  <article class="paper{% if sw.new %} is-new{% endif %}">
-    <div class="paper-media">
-      {% if sw.video %}<video src="{{ sw.video | relative_url }}" poster="{{ sw.image | relative_url }}" autoplay muted loop playsinline aria-label="{{ sw.image_caption }}"></video>{% else %}<img src="{{ sw.image | relative_url }}" alt="{{ sw.image_caption }}" loading="lazy">{% endif %}
-    </div>
-    <div class="paper-body">
-      <h4>
-        <a href="{{ sw.code }}" target="_blank" rel="noopener">{{ sw.name }}</a>
-        {% if sw.new %}<span class="badge">New</span>{% endif %}
-      </h4>
-      <p class="authors">{{ sw.description }}</p>
-      <div class="links">
-        {% if sw.code %}<a href="{{ sw.code }}" target="_blank" rel="noopener"><i class="fa fa-github" aria-hidden="true"></i> GitHub</a>{% endif %}
-        {% if sw.docs %}<a href="{{ sw.docs }}" target="_blank" rel="noopener">Docs</a>{% endif %}
-      </div>
-    </div>
-  </article>
   {% endfor %}
 </section>
 

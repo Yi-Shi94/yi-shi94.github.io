@@ -142,3 +142,8 @@ a:hover { text-decoration: underline; }
   .news li { grid-template-columns: 52px 1fr; }
   .timeline li { grid-template-columns: 1fr; gap: 0; }
 }
+
+/* ---------- Open source entries ---------- */
+.sw-title { margin: 0 0 4px; font-size: 0.95rem; font-weight: 500; }
+.sw-note { margin: 0 0 6px; color: var(--muted); font-size: 0.8rem; }
+.sw-desc { margin: 0 0 10px; color: var(--muted); font-size: 0.93rem; }

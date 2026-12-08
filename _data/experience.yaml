@@ -1,10 +1,22 @@
 experiences:
 
+- place: "University of British Columbia"
+  time: "2027"
+  title: "PhD Student (incoming)"
+  subtitle: "Joining with the Mellow Group (Led by Xue Bin Peng)"
+  category: "study"
+
 - place: "Simon Fraser University"
   time: "now"
   title: "PhD Student"
   subtitle: "Gruvi Lab; Mellow Group (Led by Xue Bin Peng) "
   category: "study"
+
+- place: "NVIDIA"
+  time: "2025-2026"
+  title: "Research Intern"
+  subtitle: "Worked with Chen Tessler and Yifeng Jiang"
+  category: "work"
 
 - place: "Shanghai AI Lab"
   time: "2022-2023"

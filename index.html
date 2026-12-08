@@ -2,256 +2,130 @@
 layout: default
 title: Home
 ---
-<!-- ========== BIO ========== -->
-<div class="docs-section" id="bio">
-  <h4>Bio</h4>
+{% assign info = site.data.main_info %}
+
+<!-- ========== HERO ========== -->
+<header class="hero" id="bio">
+  <img class="hero-photo" src="{{ info.profile_pic | relative_url }}" alt="Portrait of {{ info.name }}">
+  <div class="hero-text">
+    <h1>{{ info.name }}</h1>
+    <p class="hero-role">{{ info.title }}</p>
+    <p class="hero-email"><i class="fa fa-envelope-o" aria-hidden="true"></i> {{ info.email }}</p>
+    <div class="hero-links">
+      <a href="{{ info.google_scholar }}" target="_blank" rel="noopener"><i class="ai ai-google-scholar" aria-hidden="true"></i> Scholar</a>
+      <a href="{{ info.github }}" target="_blank" rel="noopener"><i class="fa fa-github" aria-hidden="true"></i> GitHub</a>
+      <a href="{{ info.twitter }}" target="_blank" rel="noopener"><i class="fa fa-twitter" aria-hidden="true"></i> X</a>
+      <a href="{{ info.linkedin }}" target="_blank" rel="noopener"><i class="fa fa-linkedin" aria-hidden="true"></i> LinkedIn</a>
+    </div>
+  </div>
+</header>
+
+<section class="section bio">
   <p>
-    My research interests lie in deep learning, generative models, and computer graphics. I aim to enhance the understanding of human motions and integrate AI into the 3D animation production pipeline. 
+    My research interests lie in deep learning, generative models, and computer graphics. I aim to enhance the understanding of human motion and integrate AI into the 3D animation production pipeline.
     My recent work has focused on both kinematic and physics-based motion generation. In the past, I have also conducted research in natural language processing (NLP) and 3D vision.
   </p>
-
   <p>
-  I'm a PhD student at Simon Fraser University, advised by Professor <a href="https://xbpeng.github.io/" target="_blank">Xue Bin Peng</a>.
-  Before joining SFU, I worked at Shanghai AI Lab with <a href="https://wangjingbo1219.github.io/" target="_blank">Jingbo Wang</a>, and XMOV with Congyi Wang.  
-  I received my M.Sc. from NYU in 2020 under the supervision of Professor <a href=https://nyuad.nyu.edu/en/academics/divisions/engineering/faculty/yi-fang.html target="_blank">Yi Fang</a>. 
-  I received Bachelor's degrees from Tongji University and Politecnico di Torino in 2017.   
-  </p> 
-</div>
+    I'm a PhD student at Simon Fraser University, advised by Professor <a href="https://xbpeng.github.io/" target="_blank" rel="noopener">Xue Bin Peng</a>.
+    In 2027, I will be joining the University of British Columbia (UBC) together with the group.
+    I have also interned at NVIDIA, working with Chen Tessler and Yifeng Jiang.
+    Before joining SFU, I worked at Shanghai AI Lab with <a href="https://wangjingbo1219.github.io/" target="_blank" rel="noopener">Jingbo Wang</a>, and at XMOV with Congyi Wang.
+    I received my M.Sc. from NYU in 2020 under the supervision of Professor <a href="https://nyuad.nyu.edu/en/academics/divisions/engineering/faculty/yi-fang.html" target="_blank" rel="noopener">Yi Fang</a>,
+    and Bachelor's degrees from Tongji University and Politecnico di Torino in 2017.
+  </p>
+</section>
 
+<!-- ========== NEWS ========== -->
+<section class="section" id="news">
+  <h2>News</h2>
+  <ul class="news">
+    {% for item in site.data.news.items %}
+    <li><span class="news-date">{{ item.date }}</span><span>{{ item.text }}</span></li>
+    {% endfor %}
+  </ul>
+</section>
 
 <!-- ========== PUBLICATIONS ========== -->
-<div class="docs-section" id="publications">
-  <h4>Publications</h4>
+<section class="section" id="publications">
+  <h2>Publications</h2>
+  <p class="muted">Full list on <a href="{{ info.google_scholar }}" target="_blank" rel="noopener">Google Scholar</a>.</p>
 
-  <p>All publications on <a href="{{ site.data.main_info.google_scholar }}" target="_blank">Google Scholar</a>.<br/>
-  <sup>‡</sup> indicates equal contribution.
-  </p>
-
-  <ul class="tab-nav">
-    <li><div class="button active" data-ref="#papers-selected">Recent</div></li>
-    <li><div class="button" data-ref="#papers-all">All</div></li>
-  </ul>
-
-  <div class="tab-content">
-    <div class="tab-pane active" id="papers-selected">
-      {% assign selected_papers = site.data.publications.papers | where: "selected", "y" %}
-      {% for paper in selected_papers %}
-        <div class="paper">
-          <p class="title"><b>{{ paper.title }}</b></p>
-          <p>{{ paper.authors }}</p>
-          <p><i>{{ paper.venue }}</i></p>
-           <div class="paper-buttons">
-            {% if paper.paper_pdf %}
-              <a class="button" href="{{ paper.paper_pdf | prepend: site.baseurl }}" target="_blank">Paper</a>
-            {% endif %}
-            
-            {% if paper.page %}
-              <a class="button" href="{{ paper.page }}" target="_blank">Page</a>
-            {% endif %}
-
-            {% if paper.slides %}
-              <a class="button" href="{{ paper.slides | prepend: site.baseurl }}" target="_blank">Slides</a>
-            {% endif %}
-
-            {% if paper.poster %}
-              <a class="button" href="{{ paper.poster | prepend: site.baseurl }}" target="_blank">Poster</a>
-            {% endif %}
-
-            {% if paper.video %}
-              <a class="button" href="{{ paper.video }}" target="_blank">Video</a>
-            {% endif %}
-
-            {% if paper.code %}
-              <a class="button" href="{{ paper.code }}" target="_blank">Code</a>
-            {% endif %}
-
-            {% if paper.data %}
-              <a class="button" href="{{ paper.data }}" target="_blank">Data</a>
-            {% endif %}
-            
-
-            {% if paper.demo %}
-              <a class="button" href="{{ paper.demo}}" target="_blank">Demo</a>
-            {% endif %}
-            
-
-            {% if paper.teaser %}
-            <br/>
-            <img src="{{ paper.teaser | prepend: site.baseurl }}" alt="Teaser" style="width:300px;height:200px;">
-            <hr style="width:90%;text-align:left;margin-left:0">
-           
-            {% endif %}
-
-          </div>
+  {% assign by_year = site.data.publications.papers | group_by: "year" %}
+  {% for group in by_year %}
+    <h3 class="year">{{ group.name }}</h3>
+    {% for paper in group.items %}
+    <article class="paper{% if paper.new %} is-new{% endif %}{% if paper.teaser_wide %} is-wide{% endif %}">
+      <div class="paper-media">
+        {% if paper.teaser %}
+          <img src="{{ paper.teaser | relative_url }}" alt="{{ paper.short }} teaser" loading="lazy">
+        {% else %}
+          <div class="paper-tile"><span>{{ paper.short }}</span></div>
+        {% endif %}
+      </div>
+      <div class="paper-body">
+        <h4>
+          {% if paper.page %}<a href="{{ paper.page }}" target="_blank" rel="noopener">{{ paper.title }}</a>{% else %}{{ paper.title }}{% endif %}
+          {% if paper.new %}<span class="badge">New</span>{% endif %}
+        </h4>
+        <p class="authors">{{ paper.authors | replace: "Yi Shi", "<strong>Yi Shi</strong>" }}</p>
+        <p class="venue">{{ paper.venue }}</p>
+        <div class="links">
+          {% if paper.paper_pdf %}<a href="{{ paper.paper_pdf }}" target="_blank" rel="noopener">Paper</a>{% endif %}
+          {% if paper.arxiv %}<a href="{{ paper.arxiv }}" target="_blank" rel="noopener">arXiv</a>{% endif %}
+          {% if paper.page %}<a href="{{ paper.page }}" target="_blank" rel="noopener">Project page</a>{% endif %}
+          {% if paper.video %}<a href="{{ paper.video }}" target="_blank" rel="noopener">Video</a>{% endif %}
+          {% if paper.code %}<a href="{{ paper.code }}" target="_blank" rel="noopener">Code</a>{% endif %}
+          {% if paper.data %}<a href="{{ paper.data }}" target="_blank" rel="noopener">Data</a>{% endif %}
         </div>
-      {% endfor %}
+      </div>
+    </article>
+    {% endfor %}
+  {% endfor %}
+</section>
+
+<!-- ========== OPEN SOURCE ========== -->
+<section class="section" id="software">
+  <h2>Open Source</h2>
+  {% for sw in site.data.software.items %}
+  <article class="paper{% if sw.new %} is-new{% endif %}">
+    <div class="paper-media">
+      <img src="{{ sw.image | relative_url }}" alt="{{ sw.image_caption }}" loading="lazy">
     </div>
-
-    <div class="tab-pane" id="papers-all">
-      {% for paper in site.data.publications.papers %}
-        <div class="paper">
-          <p class="title"><b>{{ paper.title }}</b></p>
-          <p>{{ paper.authors }}</p>
-          <p><i>{{ paper.venue }}</i></p>
-           <div class="paper-buttons">
-            {% if paper.paper_pdf %}
-            <a class="button" href="{{ paper.paper_pdf | prepend: site.baseurl }}" target="_blank">Paper</a>
-            {% endif %}
-            
-            
-            {% if paper.page %}
-              <a class="button" href="{{ paper.code}}" target="_blank">Page</a>
-            {% endif %}
-
-
-            {% if paper.slides %}
-              <a class="button" href="{{ paper.slides | prepend: site.baseurl }}" target="_blank">Slides</a>
-            {% endif %}
-
-            {% if paper.poster %}
-              <a class="button" href="{{ paper.poster | prepend: site.baseurl }}" target="_blank">Poster</a>
-            {% endif %}
-
-            {% if paper.video %}
-              <a class="button" href="{{ paper.video }}" target="_blank">Video</a>
-            {% endif %}
-
-            {% if paper.code %}
-              <a class="button" href="{{ paper.code }}" target="_blank">Code</a>
-            {% endif %}
-
-            {% if paper.data %}
-              <a class="button" href="{{ paper.data }}" target="_blank">Data</a>
-            {% endif %}
-
-            
-            {% if paper.demo %}
-              <a class="button" href="{{ paper.code }}" target="_blank">Demo</a>
-            {% endif %}
-
-            {% if paper.teaser %}
-              <br/>
-              <img src="{{ paper.teaser | prepend: site.baseurl }}" alt="Teaser" style="width:300px;height:200px;">
-              <hr style="width:90%;text-align:left;margin-left:0">
-              
-            {% endif %}
-          </div>
-        </div>
-      {% endfor %}
+    <div class="paper-body">
+      <h4>
+        <a href="{{ sw.code }}" target="_blank" rel="noopener">{{ sw.name }}</a>
+        {% if sw.new %}<span class="badge">New</span>{% endif %}
+      </h4>
+      <p class="authors">{{ sw.description }}</p>
+      <div class="links">
+        {% if sw.code %}<a href="{{ sw.code }}" target="_blank" rel="noopener"><i class="fa fa-github" aria-hidden="true"></i> GitHub</a>{% endif %}
+        {% if sw.docs %}<a href="{{ sw.docs }}" target="_blank" rel="noopener">Docs</a>{% endif %}
+      </div>
     </div>
-  </div>
-</div>
+  </article>
+  {% endfor %}
+</section>
 
-<!-- ========== PROJECTS ========== 
-<div class="docs-section" id="projects">
-  <h4>Projects</h4>
-
-  <ul class="tab-nav">
-    <li><div class="button active" data-ref="#projects-selected">Selected</div></li>
-    <li><div class="button" data-ref="#projects-all">All</div></li>
-  </ul>
-
-  <div class="tab-content">
-    <div class="tab-pane active" id="projects-selected">
-      {% assign selected_projects = site.data.projects.projects | where: "selected", "y" %}
-      {% for project in selected_projects %}
-        {% assign index_modulo = forloop.index0 | modulo:3 %}
-        {% if index_modulo == 0 %}
-          <div class="row">
-        {% endif %}
-
-          <div class="four columns">
-            <div class="project-container">
-
-                <div class="project-image-container">
-                  <a href="{{ project.url }}">
-                    <img src="{{ project.thumbnail }}" class="u-max-full-width" />
-                  </a>
-                </div>
-
-                <div class="project-caption">
-                  <b>{{ project.title }}</b> <br/>
-                  {{ project.subtitle }}
-                </div>
-
-            </div>
-          </div>
-
-        {% if index_modulo == 2 %}
-          </div>
-        {% endif %}
-      {% endfor %}
-    </div>
-
-    <div class="tab-pane" id="projects-all">
-      {% for project in site.data.projects.projects %}
-        {% assign index_modulo = forloop.index0 | modulo:3 %}
-        {% if index_modulo == 0 %}
-          <div class="row">
-        {% endif %}
-
-          <div class="four columns">
-            <div class="project-container">
-
-                <div class="project-image-container">
-                  <a href="{{ project.url }}">
-                    <img src="{{ project.thumbnail }}" class="u-max-full-width" />
-                  </a>
-                </div>
-
-                <div class="project-caption">
-                  <b>{{ project.title }}</b> <br/>
-                  {{ project.subtitle }}
-                </div>
-
-            </div>
-          </div>
-
-        {% if index_modulo == 2 %}
-          </div>
-        {% endif %}
-      {% endfor %}
-    </div>
-  </div>
-
-</div>
--->
-
-<!-- ========== RESUME ========== -->
-<div class="docs-section" id="resume">
-  <h4>Curriculum Vitæ</h4>
-
-  <p>Full Resume: <a href="https://www.linkedin.com/in/shiyi3/" target="_blank">LinkedIn</a>.</p>
-
-  <!-- The Timeline -->
-  <ul class="timeline">
+<!-- ========== EXPERIENCE ========== -->
+<section class="section" id="experience">
+  <h2>Experience &amp; Education</h2>
+  <p class="muted">Full résumé on <a href="{{ info.linkedin }}" target="_blank" rel="noopener">LinkedIn</a>.</p>
+  <ol class="timeline">
     {% for exp in site.data.experience.experiences %}
-    <li>
-      {% if exp.category == "work" %}
-      <div class="direction-l">
-      {% else %}
-      <div class="direction-r">
-      {% endif %}
-        <div class="flag-wrapper">
-          <span class="flag">{{ exp.place }}</span>
-          <span class="time-wrapper"><span class="time">{{ exp.time }}</span></span>
-        </div>
-        <div class="desc"><b>{{ exp.title }}</b> <br/> {{ exp.subtitle }}</div>
+    <li class="{{ exp.category }}">
+      <span class="tl-time">{{ exp.time }}</span>
+      <div>
+        <div class="tl-place">{{ exp.place }}</div>
+        {% if exp.title %}<div class="tl-title">{{ exp.title }}</div>{% endif %}
+        {% if exp.subtitle != "" %}<div class="tl-sub">{{ exp.subtitle }}</div>{% endif %}
       </div>
     </li>
     {% endfor %}
-  </ul>
-</div>
+  </ol>
+</section>
 
-<div class="docs-section" id="service">
-  <h4>Conference Reviews</h4>
-  TOG, AAAI, CVPR, ICRA, ICPR
-</div>
-
-<div class="docs-section" id="template">
-  <h4>Website Design</h4>
-  Martin Saveski created this template, and I made some modifications to it on my end.
-  <!--<br/>-->
-  Link to the original <a href="https://github.com/msaveski/www_personal" target="_blank">template</a>.
-  <br/>
-</div>  
+<!-- ========== SERVICE ========== -->
+<section class="section" id="service">
+  <h2>Academic Service</h2>
+  <p>Reviewer for TOG, SIGGRAPH, SIGGRAPH Asia, CVPR, ECCV, RSS, ICRA, RA-L, AAAI.</p>
+</section>

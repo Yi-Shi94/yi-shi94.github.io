@@ -1,7 +1,7 @@
 source:      .
 destination: ./_site
 includes:    ./_includes
-baseurl: /
+baseurl: ""
 url: http://Yi-Shi94.github.io
 
 

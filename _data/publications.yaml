@@ -1,32 +1,88 @@
 papers:
 
+- title: "GPC: Large-Scale Generative Pretraining for Transferable Motor Control"
+  short: "GPC"
+  teaser: "/assets/teasers/2026_gpc.jpg"
+  teaser_wide: y
+  authors: "Yi Shi, Yifeng Jiang, Chen Tessler, Xue Bin Peng"
+  venue: "ACM Transactions on Graphics (Proceedings of SIGGRAPH 2026)"
+  year: 2026
+  paper_pdf: "https://xbpeng.github.io/projects/GPC/GPC_2026.pdf"
+  page: "https://xbpeng.github.io/projects/GPC/index.html"
+  new: y
+
+- title: "SMP: Reusable Score-Matching Motion Priors for Physics-Based Character Control"
+  short: "SMP"
+  teaser: "/assets/teasers/2026_smp.jpg"
+  teaser_wide: y
+  authors: "Yuxuan Mu, Ziyu Zhang, Yi Shi, Dun Yang, Minami Matsumoto, Kotaro Imamura, Guy Tevet, Chuan Guo, Michael Taylor, Chang Shu, Pengcheng Xi, Xue Bin Peng"
+  venue: "ACM Transactions on Graphics (Proceedings of SIGGRAPH 2026)"
+  year: 2026
+  paper_pdf: "https://xbpeng.github.io/projects/SMP/SMP_2026.pdf"
+  page: "https://xbpeng.github.io/projects/SMP/index.html"
+  arxiv: "https://arxiv.org/abs/2512.03028"
+  video: "https://youtu.be/jBA2tWk6vzU"
+  new: y
+
+- title: "Physics-Based Motion Imitation with Adversarial Differential Discriminators"
+  short: "ADD"
+  teaser: "/assets/teasers/2025_add.jpg"
+  teaser_wide: y
+  authors: "Ziyu Zhang, Sergey Bashkirov, Dun Yang, Yi Shi, Michael Taylor, Xue Bin Peng"
+  venue: "SIGGRAPH Asia 2025"
+  year: 2025
+  paper_pdf: "https://xbpeng.github.io/projects/ADD/ADD_2025.pdf"
+  page: "https://xbpeng.github.io/projects/ADD/index.html"
+  new: y
+
+- title: "StableMotion: Training Motion Cleanup Models with Unpaired Corrupted Data"
+  short: "StableMotion"
+  teaser: "/assets/teasers/2025_stablemotion.jpg"
+  teaser_wide: y
+  authors: "Yuxuan Mu, Hung Yu Ling, Yi Shi, Ismael Baira Ojeda, Pengcheng Xi, Chang Shu, Fabio Zinno, Xue Bin Peng"
+  venue: "SIGGRAPH Asia 2025"
+  year: 2025
+  paper_pdf: "https://xbpeng.github.io/projects/StableMotion/StableMotion_2025.pdf"
+  page: "https://xbpeng.github.io/projects/StableMotion/index.html"
+  new: y
+
+- title: "PARC: Physics-based Augmentation with Reinforcement Learning for Character Controllers"
+  short: "PARC"
+  authors: "Michael Xu, Yi Shi, KangKang Yin, Xue Bin Peng"
+  venue: "SIGGRAPH 2025"
+  year: 2025
+  arxiv: "https://arxiv.org/abs/2505.04002"
+  page: "https://michaelx.io/parc/index.html"
+  teaser: "/assets/teasers/2025_parc_wide.jpg"
+  teaser_wide: y
+  new: y
+
 - title: "Interactive Character Control with Auto-Regressive Motion Diffusion Models"
+  short: "A-MDM"
   authors: "Yi Shi, Jingbo Wang, Xuekun Jiang, Bingkun Lin, Bo Dai, Xue Bin Peng"
   venue: "ACM Transactions on Graphics (Proceedings of SIGGRAPH 2024)"
+  year: 2024
   paper_pdf: "https://xbpeng.github.io/projects/AMDM/AMDM_2024.pdf"
   page: "https://yi-shi94.github.io/amdm_page/"
   video: "https://www.youtube.com/watch?v=5WE9hy0xCI4&ab_channel=YISHI"
   code: "https://github.com/Yi-Shi94/AMDM"
-  demo: "https://github.com/Yi-Shi94/AMDM"
   teaser: "/assets/teasers/2024_amdm.jpg"
-  selected: y
 
 - title: "Polyphone Disambiguation in Mandarin Chinese with Semi-Supervised Learning"
+  short: "SemiPPL"
   authors: "Yi Shi, Congyi Wang, Yu Chen, Bin Wang"
   venue: "Interspeech 2021"
+  year: 2021
   paper_pdf: "https://www.isca-archive.org/interspeech_2021/shi21d_interspeech.html"
-  page: "https://github.com/PaperMechanica/SemiPPL"
   video: "https://www.youtube.com/watch?v=sf779Tv-DgM&ab_channel=INTERSPEECH2021"
   code: "https://github.com/PaperMechanica/SemiPPL"
   teaser: "/assets/teasers/2021_semippl.png"
-  selected: n
 
-- title: " Unsupervised-Deep-Shape-Descriptor-with-Point-Distribution-Learning "
+- title: "Unsupervised Deep Shape Descriptor with Point Distribution Learning"
+  short: "DeepShape"
   authors: "Yi Shi, Mengchen Xu, Shuaihang Yuan, Yi Fang"
   venue: "CVPR 2020"
+  year: 2020
   paper_pdf: "https://openaccess.thecvf.com/content_CVPR_2020/papers/Shi_Unsupervised_Deep_Shape_Descriptor_With_Point_Distribution_Learning_CVPR_2020_paper.pdf"
-  page: "https://github.com/Yi-Shi94/Unsupervised-Deep-Shape-Descriptor-with-Point-Distribution-Learning"
   code: "https://github.com/Yi-Shi94/Unsupervised-Deep-Shape-Descriptor-with-Point-Distribution-Learning"
   teaser: "/assets/teasers/2020_deepshape.jpg"
-  selected: n
-

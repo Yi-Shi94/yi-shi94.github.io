@@ -15,7 +15,7 @@ experiences:
 - place: "NVIDIA"
   time: "2025-2026"
   title: "Research Intern"
-  subtitle: "Worked with Chen Tessler and Yifeng Jiang"
+  subtitle: '<a href="https://research.nvidia.com/labs/dair/" target="_blank" rel="noopener">DAIR</a> team (Led by <a href="https://www.umariqbal.info/" target="_blank" rel="noopener">Umar Iqbal</a>); worked with <a href="https://tesslerc.github.io/" target="_blank" rel="noopener">Chen Tessler</a> and <a href="https://cs.stanford.edu/~yifengj/" target="_blank" rel="noopener">Yifeng Jiang</a>'
   category: "work"
 
 - place: "Shanghai AI Lab"

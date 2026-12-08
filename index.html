@@ -91,7 +91,7 @@ title: Home
   {% for sw in site.data.software.items %}
   <article class="paper{% if sw.new %} is-new{% endif %}">
     <div class="paper-media">
-      <img src="{{ sw.image | relative_url }}" alt="{{ sw.image_caption }}" loading="lazy">
+      {% if sw.video %}<video src="{{ sw.video | relative_url }}" poster="{{ sw.image | relative_url }}" autoplay muted loop playsinline aria-label="{{ sw.image_caption }}"></video>{% else %}<img src="{{ sw.image | relative_url }}" alt="{{ sw.image_caption }}" loading="lazy">{% endif %}
     </div>
     <div class="paper-body">
       <h4>

@@ -2,8 +2,9 @@ items:
 
 - name: "ProtoMotions"
   description: "NVIDIA's GPU-accelerated simulation and learning framework for training physically simulated digital humans and humanoid robots. The <a href=\"https://nvlabs.github.io/ProtoMotions/user_guide/gpc.html\" target=\"_blank\" rel=\"noopener\">GPC</a> recipe (a pretrained motion prior adapted to new tasks with small PEFT adapters) ships in ProtoMotions."
-  image: "/assets/teasers/protomotions_gpc.gif"
-  image_caption: "GPC: human-scene interaction in ProtoMotions"
+  image: "/assets/teasers/protomotions_soma.jpg"
+  video: "/assets/teasers/protomotions_soma.mp4"
+  image_caption: "Simulated character doing a cartwheel and a handstand in ProtoMotions"
   code: "https://github.com/NVlabs/ProtoMotions"
   docs: "https://nvlabs.github.io/ProtoMotions/"
   new: y

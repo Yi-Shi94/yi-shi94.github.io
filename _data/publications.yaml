@@ -9,7 +9,7 @@ papers:
   venue: "ACM Transactions on Graphics (Proceedings of SIGGRAPH 2026)"
   year: 2026
   paper_pdf: "https://xbpeng.github.io/projects/GPC/GPC_2026.pdf"
-  page: "https://xbpeng.github.io/projects/GPC/index.html"
+  page: "https://yi-shi94.github.io/gpc-page/"
   new: y
 
 - title: "SMP: Reusable Score-Matching Motion Priors for Physics-Based Character Control"
@@ -20,7 +20,7 @@ papers:
   venue: "ACM Transactions on Graphics (Proceedings of SIGGRAPH 2026)"
   year: 2026
   paper_pdf: "https://xbpeng.github.io/projects/SMP/SMP_2026.pdf"
-  page: "https://xbpeng.github.io/projects/SMP/index.html"
+  page: "https://yxmu.foo/smp-page/"
   arxiv: "https://arxiv.org/abs/2512.03028"
   video: "https://youtu.be/jBA2tWk6vzU"
   new: y
@@ -33,7 +33,7 @@ papers:
   venue: "SIGGRAPH Asia 2025"
   year: 2025
   paper_pdf: "https://xbpeng.github.io/projects/ADD/ADD_2025.pdf"
-  page: "https://xbpeng.github.io/projects/ADD/index.html"
+  page: "https://add-moo.github.io/"
   new: y
 
 - title: "StableMotion: Training Motion Cleanup Models with Unpaired Corrupted Data"
@@ -44,7 +44,7 @@ papers:
   venue: "SIGGRAPH Asia 2025"
   year: 2025
   paper_pdf: "https://xbpeng.github.io/projects/StableMotion/StableMotion_2025.pdf"
-  page: "https://xbpeng.github.io/projects/StableMotion/index.html"
+  page: "https://yxmu.foo/stablemotion-page/"
   new: y
 
 - title: "PARC: Physics-based Augmentation with Reinforcement Learning for Character Controllers"

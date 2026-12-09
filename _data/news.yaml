@@ -4,10 +4,10 @@ items:
   text: "I will be joining the <b>University of British Columbia (UBC)</b> together with the group."
 
 - date: "2026"
-  text: "Two papers at <b>SIGGRAPH 2026</b>: <a href=\"https://xbpeng.github.io/projects/GPC/index.html\" target=\"_blank\">GPC</a> (first author), on large-scale generative pretraining for motor control, and <a href=\"https://xbpeng.github.io/projects/SMP/index.html\" target=\"_blank\">SMP</a>, on reusable score-matching motion priors."
+  text: "Two papers at <b>SIGGRAPH 2026</b>: <a href=\"https://yi-shi94.github.io/gpc-page/\" target=\"_blank\">GPC</a> (first author), on large-scale generative pretraining for motor control, and <a href=\"https://yxmu.foo/smp-page/\" target=\"_blank\">SMP</a>, on reusable score-matching motion priors."
 
 - date: "2025"
-  text: "Two papers at <b>SIGGRAPH Asia 2025</b>: <a href=\"https://xbpeng.github.io/projects/ADD/index.html\" target=\"_blank\">ADD</a> and <a href=\"https://xbpeng.github.io/projects/StableMotion/index.html\" target=\"_blank\">StableMotion</a>."
+  text: "Two papers at <b>SIGGRAPH Asia 2025</b>: <a href=\"https://add-moo.github.io/\" target=\"_blank\">ADD</a> and <a href=\"https://yxmu.foo/stablemotion-page/\" target=\"_blank\">StableMotion</a>."
 
 - date: "2025"
   text: "<a href=\"https://michaelx.io/parc/index.html\" target=\"_blank\">PARC</a> presented at <b>SIGGRAPH 2025</b>."
